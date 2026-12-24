@@ -11,7 +11,8 @@ Cập nhật lần cuối: 24/12/2026.
 ## Mục lục
 
 - [Chương 1. Vì sao con người chết?](chuong-01-vi-sao-con-nguoi-chet.md)
-- Chương 2. Cơ thể già đi như thế nào? *(dự kiến)*
+- [Chương 2. Cơ thể già đi như thế nào?](chuong-02-co-the-gia-di-nhu-the-nao.md)
+- Chương 3. Đo tuổi sinh học: có nên tin không? *(dự kiến)*
 
 Phần dưới đây là tổng quan nhanh về các phương pháp.
 

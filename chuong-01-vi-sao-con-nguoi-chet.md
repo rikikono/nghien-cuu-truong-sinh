@@ -164,7 +164,7 @@ Khoa học chưa thống nhất:
 4. Chữa từng bệnh riêng lẻ chỉ thêm vài năm tuổi thọ trung bình.
 5. Muốn kéo dài mạnh tuổi thọ, phải làm chậm lão hóa. **Hiện chưa ai chứng minh làm được điều đó trên người.**
 
-**Chương sau (dự kiến):** Cơ thể già đi như thế nào? 12 dấu ấn lão hóa ở mức tế bào.
+**Chương sau:** [Cơ thể già đi như thế nào? 12 dấu ấn lão hóa ở mức tế bào](chuong-02-co-the-gia-di-nhu-the-nao.md).
 
 ## Giới hạn của chương
 
