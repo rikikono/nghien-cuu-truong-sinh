@@ -114,3 +114,7 @@ Không đăng hồ sơ bệnh án hay thông tin cá nhân của bất kỳ ai.
 16. [NMN và NR với cơ xương: phân tích gộp, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12022230/)
 17. [ER-100: người tham gia đầu tiên được dùng thuốc, Longevity.Technology 2026](https://longevity.technology/news/life-bio-reaches-first-clinical-milestone-for-osk-therapy/)
 18. [FDA cảnh báo về truyền huyết tương người trẻ, 2019](https://www.fda.gov/BiologicsBloodVaccines/SafetyAvailability/ucm631374.htm)
+
+## Giấy phép
+
+Nội dung dùng giấy phép [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Bạn được chia sẻ và chỉnh sửa, kể cả cho mục đích thương mại, miễn là ghi nguồn `rikikono/nghien-cuu-truong-sinh` và nêu rõ phần đã thay đổi. Các bài báo được dẫn link vẫn thuộc bản quyền của tác giả gốc.
