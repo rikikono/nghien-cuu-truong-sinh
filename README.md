@@ -8,6 +8,13 @@ Tổng hợp bằng chứng khoa học về kéo dài tuổi thọ (lifespan) v�
 
 Cập nhật lần cuối: 24/12/2026.
 
+## Mục lục
+
+- [Chương 1. Vì sao con người chết?](chuong-01-vi-sao-con-nguoi-chet.md)
+- Chương 2. Cơ thể già đi như thế nào? *(dự kiến)*
+
+Phần dưới đây là tổng quan nhanh về các phương pháp.
+
 ## Thang bằng chứng
 
 | Mức | Ý nghĩa |
