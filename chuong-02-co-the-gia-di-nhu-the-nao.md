@@ -186,7 +186,7 @@ Ba câu hỏi còn bỏ ngỏ:
 4. Một phần thay đổi bắt đầu từ rất sớm, có thể trước tuổi 40.
 5. Có thành phần của "tuổi già", như viêm mạn tính, có thể phụ thuộc nhiều vào môi trường sống.
 
-**Chương sau (dự kiến):** Đo tuổi sinh học bằng cách nào, và có nên tin các xét nghiệm đó không?
+**Chương sau:** [Đo tuổi sinh học: có nên tin không?](chuong-03-do-tuoi-sinh-hoc.md)
 
 ## Giới hạn của chương
 

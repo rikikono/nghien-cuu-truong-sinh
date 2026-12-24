@@ -12,7 +12,8 @@ Cập nhật lần cuối: 24/12/2026.
 
 - [Chương 1. Vì sao con người chết?](chuong-01-vi-sao-con-nguoi-chet.md)
 - [Chương 2. Cơ thể già đi như thế nào?](chuong-02-co-the-gia-di-nhu-the-nao.md)
-- Chương 3. Đo tuổi sinh học: có nên tin không? *(dự kiến)*
+- [Chương 3. Đo tuổi sinh học: có nên tin không?](chuong-03-do-tuoi-sinh-hoc.md)
+- Chương 4. Vận động, ăn uống, giấc ngủ và phòng bệnh *(dự kiến)*
 
 Phần dưới đây là tổng quan nhanh về các phương pháp.
 
