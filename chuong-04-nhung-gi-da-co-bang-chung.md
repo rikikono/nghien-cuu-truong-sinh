@@ -44,7 +44,9 @@ So với chương 1: xóa sổ hoàn toàn ung thư chỉ thêm khoảng 3 năm 
 - 🟢 **Giữ khả năng đi lại.** Thử nghiệm LIFE, 1.635 người 70–89 tuổi ít vận động: tập có hướng dẫn làm giảm 18% nguy cơ mất khả năng đi bộ 400 m [[7]](#nguồn).
 - 🔴 **Kéo dài tuổi thọ người già khỏe mạnh.** Thử nghiệm Generation 100, 1.567 người 70–77 tuổi, tập có giám sát trong 5 năm: tử vong **không khác biệt** so với nhóm chỉ được khuyên theo hướng dẫn chung [[8]](#nguồn).
 
-Generation 100 không có nghĩa là tập vô ích. Nhóm đối chứng cũng vận động nhiều, và 80% người tham gia vốn đã năng động. Bài học hợp lý hơn là: lợi ích lớn nhất nằm ở bước chuyển từ **không vận động sang có vận động**. Với người đã năng động, tập thêm có thể không giúp sống lâu hơn nhiều.
+- 🔴 **Can thiệp lối sống ở người tiền tiểu đường.** Thử nghiệm DPP, 3.234 người, theo dõi 21 năm: chương trình ăn uống và vận động tích cực ngừa được tiểu đường nhưng **không giảm tử vong** (HR 1,02) [[28]](#nguồn). Sau vài năm đầu, chương trình lối sống được mở cho cả nhóm đối chứng, nên khác biệt giữa các nhóm có thể đã bị thu hẹp.
+
+Các kết quả này không có nghĩa là tập vô ích. Trong Generation 100, nhóm đối chứng cũng vận động nhiều, và 80% người tham gia vốn đã năng động. Bài học hợp lý hơn là: lợi ích lớn nhất nằm ở bước chuyển từ **không vận động sang có vận động**. Với người đã năng động, tập thêm có thể không giúp sống lâu hơn nhiều.
 
 ## 4.4. Ăn uống
 
@@ -154,7 +156,7 @@ Người muốn chờ công nghệ của mục tiêu thứ hai cũng cần làm 
 4. Vitamin D và vitamin tổng hợp uống đại trà không cho thấy giúp sống lâu hơn.
 5. Lợi ích lớn nhất đến từ việc rời khỏi vùng xấu nhất: bỏ thuốc, bắt đầu vận động, điều trị huyết áp cao.
 
-**Chương sau (dự kiến):** Thuốc và liệu pháp chống lão hóa: rapamycin, metformin, senolytic, NMN và tái lập trình tế bào.
+**Chương sau:** [Thuốc và liệu pháp chống lão hóa: rapamycin, metformin, senolytic, NMN và tái lập trình tế bào](chuong-05-thuoc-va-lieu-phap.md).
 
 ## Giới hạn của chương
 
@@ -193,3 +195,4 @@ Người muốn chờ công nghệ của mục tiêu thứ hai cũng cần làm 
 25. [Vắc-xin viêm gan B và ung thư gan ở trẻ em Đài Loan, *NEJM* 1997](https://pubmed.ncbi.nlm.nih.gov/9197213/)
 26. [Nội soi đại tràng: ước tính ở người thực sự đi soi, 2025](https://pubmed.ncbi.nlm.nih.gov/40278966/)
 27. [Quan hệ xã hội và tử vong, *PLoS Medicine* 2010](https://pubmed.ncbi.nlm.nih.gov/20668659/)
+28. [DPP: metformin, lối sống và tử vong, *Diabetes Care* 2021](https://pubmed.ncbi.nlm.nih.gov/34697033/)

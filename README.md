@@ -14,7 +14,8 @@ Cập nhật lần cuối: 24/12/2026.
 - [Chương 2. Cơ thể già đi như thế nào?](chuong-02-co-the-gia-di-nhu-the-nao.md)
 - [Chương 3. Đo tuổi sinh học: có nên tin không?](chuong-03-do-tuoi-sinh-hoc.md)
 - [Chương 4. Những gì đã có bằng chứng trên người](chuong-04-nhung-gi-da-co-bang-chung.md): vận động, ăn uống, giấc ngủ, phòng bệnh
-- Chương 5. Thuốc và liệu pháp chống lão hóa *(dự kiến)*
+- [Chương 5. Thuốc và liệu pháp chống lão hóa](chuong-05-thuoc-va-lieu-phap.md)
+- Chương 6. Tương lai của trường sinh *(dự kiến)*
 
 Phần dưới đây là tổng quan nhanh về các phương pháp.
 
@@ -61,6 +62,8 @@ Các dấu ấn này ảnh hưởng lẫn nhau, nên khó kỳ vọng một viê
 | Semaglutide | A | SELECT: tử vong chung 4,3% so với 5,2% (HR 0,81) [[8]](#nguồn) | Chỉ ở người thừa cân/béo phì **đã có bệnh tim mạch**; tử vong chung là tiêu chí phụ. Không phải thuốc trường sinh cho người khỏe |
 
 ## 3. Can thiệp đang nghiên cứu
+
+Chi tiết và cập nhật mới nhất: [chương 5](chuong-05-thuoc-va-lieu-phap.md).
 
 | Phương pháp | Mức | Kết quả chính | Còn thiếu |
 |---|---|---|---|
