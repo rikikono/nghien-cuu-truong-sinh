@@ -15,7 +15,7 @@ Cập nhật lần cuối: 24/12/2026.
 - [Chương 3. Đo tuổi sinh học: có nên tin không?](chuong-03-do-tuoi-sinh-hoc.md)
 - [Chương 4. Những gì đã có bằng chứng trên người](chuong-04-nhung-gi-da-co-bang-chung.md): vận động, ăn uống, giấc ngủ, phòng bệnh
 - [Chương 5. Thuốc và liệu pháp chống lão hóa](chuong-05-thuoc-va-lieu-phap.md)
-- Chương 6. Tương lai của trường sinh *(dự kiến)*
+- [Chương 6. Tương lai của trường sinh](chuong-06-tuong-lai-truong-sinh.md)
 
 Phần dưới đây là tổng quan nhanh về các phương pháp.
 

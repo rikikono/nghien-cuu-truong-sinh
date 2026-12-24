@@ -156,7 +156,7 @@ Trượt từ hai câu trở lên thì nên chờ thêm bằng chứng.
 4. Rapamycin và metformin đều có thử nghiệm gợi ý làm **giảm lợi ích của tập luyện**, trong khi tập luyện có bằng chứng trên người tốt hơn.
 5. Tái lập trình tế bào là hướng táo bạo nhất, và cũng ở giai đoạn sớm nhất.
 
-**Chương sau (dự kiến):** Tương lai của trường sinh: điều gì khả thi trong 10–30 năm tới, và những câu hỏi đạo đức đi kèm.
+**Chương sau:** [Tương lai của trường sinh: điều gì khả thi trong 10–30 năm tới, và những câu hỏi đạo đức đi kèm](chuong-06-tuong-lai-truong-sinh.md).
 
 ## Giới hạn của chương
 
