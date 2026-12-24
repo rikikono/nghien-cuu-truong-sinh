@@ -13,7 +13,8 @@ Cập nhật lần cuối: 24/12/2026.
 - [Chương 1. Vì sao con người chết?](chuong-01-vi-sao-con-nguoi-chet.md)
 - [Chương 2. Cơ thể già đi như thế nào?](chuong-02-co-the-gia-di-nhu-the-nao.md)
 - [Chương 3. Đo tuổi sinh học: có nên tin không?](chuong-03-do-tuoi-sinh-hoc.md)
-- Chương 4. Vận động, ăn uống, giấc ngủ và phòng bệnh *(dự kiến)*
+- [Chương 4. Những gì đã có bằng chứng trên người](chuong-04-nhung-gi-da-co-bang-chung.md): vận động, ăn uống, giấc ngủ, phòng bệnh
+- Chương 5. Thuốc và liệu pháp chống lão hóa *(dự kiến)*
 
 Phần dưới đây là tổng quan nhanh về các phương pháp.
 

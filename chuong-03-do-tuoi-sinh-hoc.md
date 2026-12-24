@@ -143,7 +143,7 @@ Các chỉ số dưới đây rẻ hơn, quen thuộc với bác sĩ, và phần
 4. Tuyên bố "đảo ngược tuổi" cần nhóm đối chứng, đủ người và nhiều đồng hồ cùng cho một kết quả.
 5. Huyết áp, thể lực và lực nắm tay vẫn là "đồng hồ" đáng đồng tiền nhất.
 
-**Chương sau (dự kiến):** Những gì đã có bằng chứng trên người: vận động, ăn uống, giấc ngủ và phòng bệnh.
+**Chương sau:** [Những gì đã có bằng chứng trên người: vận động, ăn uống, giấc ngủ và phòng bệnh](chuong-04-nhung-gi-da-co-bang-chung.md).
 
 ## Giới hạn của chương
 
